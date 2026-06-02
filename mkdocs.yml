@@ -1,0 +1,47 @@
+site_name: VMware PAIF 學習軌跡與知識庫
+site_description: 紀錄 VMware Private AI Foundation 部署、GPU 虛擬化與 MLOps 實踐
+site_author: Chu Chiao Lin
+
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      toggle:
+        icon: material/brightness-7
+        name: 切換至暗黑模式
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      toggle:
+        icon: material/brightness-4
+        name: 切換至明亮模式
+
+nav:
+  - 🏠 首頁與進度: index.md
+  - 🛠️ 架構與硬體 (Month 1-2):
+    - VCF 基礎設定: infrastructure/vcf-setup.md
+    - GPU 虛擬化技術: infrastructure/gpu-virtualization.md
+  - 🐳 容器與服務 (Month 3-4):
+    - Tanzu K8s 與 GPU Operator: ai-services/tanzu-k8s.md
+    - Private AI 核心服務: ai-services/vcf-private-ai.md
+  - 🧠 實踐與營運 (Month 5-6):
+    - LLM 與 RAG 部署: mlops/llm-rag-deployment.md
+    - 監控與 MLOps 治理: mlops/monitoring.md
+  - 🐛 問題排查紀錄: troubleshooting/error-logs.md
+
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - admonition
+  - pymdownx.details
